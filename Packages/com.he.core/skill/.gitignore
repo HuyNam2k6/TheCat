@@ -1,0 +1,19 @@
+# Unity & IDE Artifacts
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+bin/
+obj/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "name": "He.Core.Samples",
+  "rootNamespace": "He.Core.Samples",
+  "references": [
+    "He.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
