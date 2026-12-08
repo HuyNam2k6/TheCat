@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa99b60a4aa71245846e3497397f16d, type: 3}
+  m_Name: Level_28
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.LevelConfigSO
+  levelNumber: 28
+  levelTitle: Booster Test
+  tutorialHint: 
+  laneCount: 3
+  lane0Forward: 1
+  lane1Forward: 0
+  lane2Forward: 1
+  baseSecondsPerPlate: 1.5
+  primaryPattern: 0
+  hasStutter: 0
+  hasZigzag: 0
+  hasLaneShift: 0
+  hasCrossover: 0
+  hasFog: 0
+  hasVariableSpeed: 1
+  speedCycleSeconds:
+  - 1.5
+  - 1.2
+  - 1
+  speedCycleStepDuration: 15
+  autoReverseIntervalSeconds: 0
+  targetOrders: 10
+  targetGold: 9200
+  requiredAccuracyPercent: 96
+  defectRatio: 0.52
+  c2Weight: 0.25
+  c3Weight: 0.5
+  hazardWeight: 0.18
+  bombWeight: 0.2
+  boss: 0
+  isDoubleOrder: 1
+  isRandomOrder: 1
+  allowTwoStar: 1
+  allowThreeStar: 1
+  isFinalLevel30: 0
+  star1QuestDescription: Complete 10 Orders
+  star2QuestDescription: Use >= 3 different Boosters
+  star3QuestDescription: 0 Bombs exploded across all 4 challenge waves

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa99b60a4aa71245846e3497397f16d, type: 3}
+  m_Name: Level_05
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.LevelConfigSO
+  levelNumber: 5
+  levelTitle: "\u0110\u01A1n H\xE0ng \u0110\u1EA7u Ti\xEAn"
+  tutorialHint: "K\xE9o \u0111\u0129a C\xE1 H\u1ED3i 1\u2605 xu\u1ED1ng B\xE0n Order
+    \u0111\u1EC3 tr\u1EA3 \u0111\u01A1n v\xE0 vu\u1ED1t b\u1ECF \u0111\u0129a l\u1ED7i."
+  laneCount: 1
+  lane0Forward: 1
+  lane1Forward: 1
+  lane2Forward: 1
+  baseSecondsPerPlate: 2.5
+  primaryPattern: 0
+  hasStutter: 0
+  hasZigzag: 0
+  hasLaneShift: 0
+  hasCrossover: 0
+  hasFog: 0
+  hasVariableSpeed: 0
+  speedCycleSeconds: []
+  speedCycleStepDuration: 8
+  autoReverseIntervalSeconds: 0
+  targetOrders: 5
+  targetGold: 1500
+  requiredAccuracyPercent: 92
+  defectRatio: 0.32
+  c2Weight: 0
+  c3Weight: 0
+  hazardWeight: 0
+  bombWeight: 0
+  boss: 0
+  isDoubleOrder: 0
+  isRandomOrder: 0
+  allowTwoStar: 0
+  allowThreeStar: 0
+  isFinalLevel30: 0
+  star1QuestDescription: Complete 3 Orders
+  star2QuestDescription: Complete 5 Orders
+  star3QuestDescription: Complete 5 Orders + Accuracy > 93%

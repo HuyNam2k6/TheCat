@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa99b60a4aa71245846e3497397f16d, type: 3}
+  m_Name: Level_30
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.LevelConfigSO
+  levelNumber: 30
+  levelTitle: 'Final Boss: Vulpes (Save The Sushi!)'
+  tutorialHint: 
+  laneCount: 3
+  lane0Forward: 1
+  lane1Forward: 0
+  lane2Forward: 1
+  baseSecondsPerPlate: 1.3
+  primaryPattern: 4
+  hasStutter: 0
+  hasZigzag: 0
+  hasLaneShift: 0
+  hasCrossover: 1
+  hasFog: 0
+  hasVariableSpeed: 1
+  speedCycleSeconds:
+  - 1.3
+  - 1
+  speedCycleStepDuration: 8
+  autoReverseIntervalSeconds: 7
+  targetOrders: 12
+  targetGold: 12000
+  requiredAccuracyPercent: 98
+  defectRatio: 0.55
+  c2Weight: 0.2
+  c3Weight: 0.55
+  hazardWeight: 0.2
+  bombWeight: 0.25
+  boss: 3
+  isDoubleOrder: 1
+  isRandomOrder: 1
+  allowTwoStar: 1
+  allowThreeStar: 1
+  isFinalLevel30: 1
+  star1QuestDescription: Complete 12 Orders
+  star2QuestDescription: "Complete >= 3 Orders with 3\u2605 dishes"
+  star3QuestDescription: "Accuracy >= 98% + 0 Bombs + Serve Golden Sushi 3\u2605"

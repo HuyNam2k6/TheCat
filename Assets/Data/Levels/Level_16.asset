@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa99b60a4aa71245846e3497397f16d, type: 3}
+  m_Name: Level_16
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.LevelConfigSO
+  levelNumber: 16
+  levelTitle: Variable Speed
+  tutorialHint: 
+  laneCount: 2
+  lane0Forward: 1
+  lane1Forward: 0
+  lane2Forward: 1
+  baseSecondsPerPlate: 2
+  primaryPattern: 0
+  hasStutter: 0
+  hasZigzag: 0
+  hasLaneShift: 0
+  hasCrossover: 0
+  hasFog: 0
+  hasVariableSpeed: 1
+  speedCycleSeconds:
+  - 2
+  - 1.6
+  - 2.2
+  - 1.5
+  speedCycleStepDuration: 9
+  autoReverseIntervalSeconds: 0
+  targetOrders: 9
+  targetGold: 4200
+  requiredAccuracyPercent: 95
+  defectRatio: 0.44
+  c2Weight: 0.75
+  c3Weight: 0
+  hazardWeight: 0
+  bombWeight: 0
+  boss: 0
+  isDoubleOrder: 1
+  isRandomOrder: 1
+  allowTwoStar: 1
+  allowThreeStar: 0
+  isFinalLevel30: 0
+  star1QuestDescription: Complete 9 Orders
+  star2QuestDescription: Reach Combo x5
+  star3QuestDescription: Accuracy >= 95%

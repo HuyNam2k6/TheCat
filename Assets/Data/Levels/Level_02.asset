@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa99b60a4aa71245846e3497397f16d, type: 3}
+  m_Name: Level_02
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.LevelConfigSO
+  levelNumber: 2
+  levelTitle: "Gi\u1EEF V\u1EC7 Sinh Qu\u1EA7y"
+  tutorialHint: "Vu\u1ED1t tr\xFAng Th\xF9ng R\xE1c g\xF3c ph\u1EA3i; n\xE9m tr\u01B0\u1EE3t
+    b\u1ECB tr\u1EEB 50 V\u1EC7 Sinh."
+  laneCount: 1
+  lane0Forward: 1
+  lane1Forward: 1
+  lane2Forward: 1
+  baseSecondsPerPlate: 2.8
+  primaryPattern: 0
+  hasStutter: 0
+  hasZigzag: 0
+  hasLaneShift: 0
+  hasCrossover: 0
+  hasFog: 0
+  hasVariableSpeed: 0
+  speedCycleSeconds: []
+  speedCycleStepDuration: 8
+  autoReverseIntervalSeconds: 0
+  targetOrders: 0
+  targetGold: 700
+  requiredAccuracyPercent: 90
+  defectRatio: 0.3
+  c2Weight: 0
+  c3Weight: 0
+  hazardWeight: 0
+  bombWeight: 0
+  boss: 0
+  isDoubleOrder: 0
+  isRandomOrder: 0
+  allowTwoStar: 0
+  allowThreeStar: 0
+  isFinalLevel30: 0
+  star1QuestDescription: Score > 700 Gold
+  star2QuestDescription: Swipe Miss <= 2 times
+  star3QuestDescription: Hygiene >= 90%

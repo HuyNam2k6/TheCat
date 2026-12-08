@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa99b60a4aa71245846e3497397f16d, type: 3}
+  m_Name: Level_18
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.LevelConfigSO
+  levelNumber: 18
+  levelTitle: "L\u1ED7i Vi N\u1EA5m C3"
+  tutorialHint: "Ch\xFA \xFD soi k\u1EF9 m\u1ED1c tr\u1EAFng li ti C3 v\xE0 d\u1ECB
+    v\u1EADt nguy hi\u1EC3m t\u1EEB m\xE0n 18+!"
+  laneCount: 2
+  lane0Forward: 1
+  lane1Forward: 0
+  lane2Forward: 1
+  baseSecondsPerPlate: 1.6
+  primaryPattern: 0
+  hasStutter: 0
+  hasZigzag: 0
+  hasLaneShift: 0
+  hasCrossover: 0
+  hasFog: 0
+  hasVariableSpeed: 0
+  speedCycleSeconds: []
+  speedCycleStepDuration: 8
+  autoReverseIntervalSeconds: 0
+  targetOrders: 8
+  targetGold: 4800
+  requiredAccuracyPercent: 94
+  defectRatio: 0.44
+  c2Weight: 0.5
+  c3Weight: 0.35
+  hazardWeight: 0.15
+  bombWeight: 0
+  boss: 0
+  isDoubleOrder: 1
+  isRandomOrder: 1
+  allowTwoStar: 1
+  allowThreeStar: 0
+  isFinalLevel30: 0
+  star1QuestDescription: Complete 8 Orders
+  star2QuestDescription: Trash > 5 C3 defects
+  star3QuestDescription: Serve 0 C3/Hazard defects to guests

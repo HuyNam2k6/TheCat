@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4786654acad8c249870785029745e9b, type: 3}
+  m_Name: BoosterConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.BoosterConfigSO
+  boosters:
+  - type: 0
+    displayName: Otter Magnifier
+    description: Highlights all defective plates, hazards, and bombs in deep maroon
+      for 5s.
+    durationSeconds: 5
+    cooldownSeconds: 12
+    baseCrabCoinPrice: 120
+    unlockLevel: 14
+    icon: {fileID: 0}
+  - type: 1
+    displayName: Reverse Belt
+    description: Rewinds all conveyor belts for 3s to recover missed orders.
+    durationSeconds: 3
+    cooldownSeconds: 15
+    baseCrabCoinPrice: 280
+    unlockLevel: 10
+    icon: {fileID: 0}
+  - type: 2
+    displayName: Freeze Belt
+    description: Freezes all conveyor belts and timers for 5s.
+    durationSeconds: 5
+    cooldownSeconds: 18
+    baseCrabCoinPrice: 320
+    unlockLevel: 13
+    icon: {fileID: 0}
+  - type: 3
+    displayName: Otter Chef
+    description: Instantly clears 100% of defective plates, hazards, and bombs on
+      screen.
+    durationSeconds: 0
+    cooldownSeconds: 25
+    baseCrabCoinPrice: 550
+    unlockLevel: 15
+    icon: {fileID: 0}
+  bundles:
+  - bundleType: 0
+    displayName: Starter Pack
+    magnifierCount: 3
+    reverseBeltCount: 2
+    freezeCount: 0
+    otterChefCount: 0
+    discountPercent: 20
+  - bundleType: 1
+    displayName: Survival Bundle
+    magnifierCount: 0
+    reverseBeltCount: 2
+    freezeCount: 0
+    otterChefCount: 2
+    discountPercent: 0
+  standardDailyPurchases: 3
+  extraPurchaseSurchargeRate: 0.1

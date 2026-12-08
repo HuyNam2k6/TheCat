@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2246d446e2d51344394bd68f298ded11, type: 3}
+  m_Name: Defect_E_C3
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.DefectSO
+  category: 5
+  defectClass: 3
+  defectId: E_C3
+  displayName: Timed Bomb (8s)
+  description: 8-second timed bomb; explodes for heavy Gold & Hygiene loss.
+  minLevel: 19
+  isBomb: 1
+  bombFuseSeconds: 8
+  hygienePenalty: 50
+  goldPenalty: 200
+  breaksCombo: 1
+  magnifierHighlightColor: {r: 0.459, g: 0.137, b: 0.09, a: 1}

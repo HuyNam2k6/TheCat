@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa99b60a4aa71245846e3497397f16d, type: 3}
+  m_Name: Level_10
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.LevelConfigSO
+  levelNumber: 10
+  levelTitle: "Booster \u0110\u1EA3o Chi\u1EC1u"
+  tutorialHint: "B\u1EA5m \u0110\u1EA3o Chi\u1EC1u \u0111\u1EC3 tua ng\u01B0\u1EE3c
+    b\u0103ng chuy\u1EC1n 3s khi \u0111\u0129a \u0111\u01A1n h\xE0ng s\u1EAFp tr\xF4i
+    m\u1EA5t!"
+  laneCount: 2
+  lane0Forward: 1
+  lane1Forward: 1
+  lane2Forward: 1
+  baseSecondsPerPlate: 2.1
+  primaryPattern: 0
+  hasStutter: 0
+  hasZigzag: 0
+  hasLaneShift: 0
+  hasCrossover: 0
+  hasFog: 0
+  hasVariableSpeed: 0
+  speedCycleSeconds: []
+  speedCycleStepDuration: 8
+  autoReverseIntervalSeconds: 0
+  targetOrders: 6
+  targetGold: 2800
+  requiredAccuracyPercent: 93
+  defectRatio: 0.38
+  c2Weight: 0.38
+  c3Weight: 0
+  hazardWeight: 0
+  bombWeight: 0
+  boss: 0
+  isDoubleOrder: 1
+  isRandomOrder: 0
+  allowTwoStar: 0
+  allowThreeStar: 0
+  isFinalLevel30: 0
+  star1QuestDescription: Complete 6 Orders
+  star2QuestDescription: Use Reverse Belt at least once
+  star3QuestDescription: Save an outgoing Order plate with Reverse

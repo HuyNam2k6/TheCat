@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7582969126798263054
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 133320318699342847}
+  - component: {fileID: 1490334696028754666}
+  - component: {fileID: 4980546384926227107}
+  m_Layer: 0
+  m_Name: AudioManagerPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &133320318699342847
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7582969126798263054}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1490334696028754666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7582969126798263054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d977016fc294844d897fd496daec6e8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: He.Core::He.Core.Audio.AudioManager
+  autoUnparentOnAwake: 1
+  emitterPrefab: {fileID: 2359450644894484479, guid: 7bad76ec199ab8f48868b6d7fde58ea7, type: 3}
+  defaultPoolCapacity: 16
+  maxPoolSize: 64
+  maxFrequentSoundInstances: 8
+--- !u!114 &4980546384926227107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7582969126798263054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64ea71a21ddf0294d91b50e834096039, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Ottershi.Runtime::Ottershi.UI.AudioCueBridge
+  serveGoodSound: {fileID: 0}
+  trashGoodSound: {fileID: 0}
+  mistakeSound: {fileID: 0}
+  orderCompletedSound: {fileID: 0}
+  comboMilestoneSound: {fileID: 0}
+  bombExplodedSound: {fileID: 0}
+  boosterActivatedSound: {fileID: 0}
+  bossActionSound: {fileID: 0}
+  levelWinSound: {fileID: 0}
+  levelLoseSound: {fileID: 0}

@@ -41,7 +41,7 @@ namespace He.Core.Patterns
                     return null;
                 }
 
-                if (FindFirstObjectByType<ServiceLocatorGlobalBootstrapper>() is { } bootstrapper)
+                if (FindAnyObjectByType<ServiceLocatorGlobalBootstrapper>() is { } bootstrapper)
                 {
                     bootstrapper.BootstrapOnDemand();
                     return s_Global;

@@ -27,7 +27,7 @@ namespace He.Core.Patterns
 
                 if (instance == null)
                 {
-                    instance = FindFirstObjectByType<T>();
+                    instance = FindAnyObjectByType<T>();
                     if (instance == null)
                     {
                         if (CoreLifecycle.IsQuitting)
@@ -66,7 +66,7 @@ namespace He.Core.Patterns
 
             DontDestroyOnLoad(gameObject);
 
-            T[] existingInstances = FindObjectsByType<T>(FindObjectsSortMode.None);
+            T[] existingInstances = FindObjectsByType<T>();
             for (int i = 0; i < existingInstances.Length; i++)
             {
                 if (existingInstances[i] is RegulatorSingleton<T> older &&

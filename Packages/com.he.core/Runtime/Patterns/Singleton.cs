@@ -24,7 +24,7 @@ namespace He.Core.Patterns
 
                 if (instance == null)
                 {
-                    instance = FindFirstObjectByType<T>();
+                    instance = FindAnyObjectByType<T>();
                     if (instance == null)
                     {
                         if (CoreLifecycle.IsQuitting)

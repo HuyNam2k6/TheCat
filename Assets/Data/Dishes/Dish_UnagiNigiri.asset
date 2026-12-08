@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd429e26954930249abcfcec09255d5e, type: 3}
+  m_Name: Dish_UnagiNigiri
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.SushiDishSO
+  dishType: 3
+  displayName: Unagi Nigiri
+  baseGold: 80
+  oneStarMultiplier: 1
+  twoStarMultiplier: 2
+  threeStarMultiplier: 3.5
+  isGoldenSpecial: 0
+  minimumStarTier: 1
+  goodSprite: {fileID: 941109802108315579, guid: 5b931f23178ef2643910f086beb9e081, type: 3}
+  defectSprite: {fileID: -5955890537206576586, guid: 073bc887dab87b141895e7fd3179a87c, type: 3}
+  plateSprite: {fileID: -6270539977399547554, guid: c34831d68039d39469ece009949be320, type: 3}

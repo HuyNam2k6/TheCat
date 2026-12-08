@@ -1,0 +1,20 @@
+{
+  "name": "Ottershi.Editor",
+  "rootNamespace": "Ottershi.UI.Editor",
+  "references": [
+    "Ottershi.Runtime",
+    "He.Core",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

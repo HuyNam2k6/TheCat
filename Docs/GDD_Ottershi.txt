@@ -1,0 +1,599 @@
+﻿GAME DESIGN DOCUMENT: OTTERSHI
+NG 1. GIỚI THIỆU ĐỀ TÀI
+Giới thiệu chung
+Tên game: Ottershi: Sushi Emergency
+Thể loại: Casual / Time-Management / Action-Puzzle
+Nền tảng: Mobile (iOS / Android)
+📖 CỐT TRUYỆN SƠ LƯỢC
+Nhà hàng sushi truyền thống của gia đình chú Rái cá Otty đang đứng trước nguy cơ phá sản do sự phá hoại liên tục từ Cáo Vulpes và Chuột Bão. Cùng sự hỗ trợ đắc lực từ chú Mèo Momi, Otty phải trực tiếp đứng bếp, quản lý hệ thống băng chuyền, vượt qua các đợt kiểm tra ẩm thực hà khắc để khôi phục danh tiếng và đưa tiệm sushi 5 sao gia truyền trở lại thời hoàng kim.
+🎮 LỐI CHƠI CỐT LÕI (CORE GAMEPLAY)
+Lối chơi chính của Ottershi: Sushi Emergency xoay quanh việc người chơi phải thực hiện song song 2 nhiệm vụ siêu tốc trên hệ thống băng chuyền trôi liên tục:
+1. Nhiệm vụ 1 – Lọc Rác & Bảo Vệ Vệ Sinh:
+   * Phát hiện các loại đĩa hỏng, đĩa dị vật, bẫy nguyên liệu hoặc bom đếm giờ trôi trên băng.
+   * Thực hiện thao tác vuốt ra ngoài hoặc ném vào Thùng Rác để giữ cho chỉ số Vệ Sinh của nhà hàng không bị tụt giảm và tránh bị nổ bom.
+2. Nhiệm vụ 2 – Gom Order & Ghép Món Cấp Cao (Merge Order):
+   * Quan sát các món ăn yêu cầu hiển thị trên Bảng Order.
+   * Với món sushi thông thường: Người chơi vuốt đĩa ngon chuẩn xuống Bàn Order phía dưới màn hình.
+   * Với món yêu cầu cấp cao (2 Sao / 3 Sao): Người chơi kéo 2 đến 3 đĩa sushi cùng loại trôi trên băng về đặt tại Bàn Order để tiến hành ghép (Merge) trực tiếp thành món sushi 2 sao hoặc 3 sao đúng theo yêu cầu.
+   * Khi thu thập và ghép đủ bộ món theo Order → Hoàn thành 1 COMBO bùng nổ (nhân x2, x3, x5 điểm, nhận thưởng Vàng bội thu và kích hoạt trạng thái Frenzy Mode).
+* Soi Lỗi Vi Tế Đa Dạng: Thử thách thị giác qua 3 cấp độ lỗi (C1, C2, C3) từ thô đến tinh vi: nguyên liệu hết hạn, vết vi mốc ẩn dưới xốt, độ tươi bóng của cá, bẫy ớt đỏ ruột rỗng hay thanh cua giả.
+* Thử Thách Biến Đổi & Trận Đấu Boss: Vượt qua 30 màn chơi đầy kịch tính với băng chuyền đảo chiều, giật cục, cúp điện dùng Đèn Pin, buồng kính mờ, băng chuyền kép ngược chiều, hệ thống 3 Booster hỗ trợ cùng các trận đấu Boss dồn dập (Thanh Tra Mei, Master Ryu, Final Boss Vulpes).
+ Tầm nhìn cốt truyện
+3.3 Câu chuyện mở đầu
+
+
+1. KỊCH BẢN CUTSCENE MỞ ĐẦU (INTRO CUTSCENE - 15 GIÂY)
+* Cảnh 1 (0s - 4s) – Ký ức về Tiệm Sushi Hoàng Kim:
+   * Hình ảnh: Khung ảnh màu xám ấm áp. Ông nội Rái cá đang mỉm cười vuốt tóc Otty lúc nhỏ bên gian bếp sushi gia truyền đông vui ngập tràn tiếng cười.
+   * Lời thoại (Text Bubble): "Otty à, sushi ngon không chỉ ở cá tươi, mà ở tấm lòng tỉ mỉ của người làm bếp..."
+* Cảnh 2 (4s - 8s) – Thực tế phũ phàng & Âm mưu của VulpesCorp:
+   * Hình ảnh: Màn hình chuyển sang tông màu xám ảm đạm. Tiệm ăn vắng bóng khách, băng chuyền cũ kỹ đóng bụi. Bên kia đường, Cáo Vulpes đứng trước tòa nhà tập đoàn công nghiệp VulpesCorp đồ sộ, nhếch môi cười đểu cán.
+   * Lời thoại: "Tiệm ăn rác rưởi này sắp tiêu rồi! Chuột Bão, mau vào 'dọn dẹp' nốt cho ta!"
+* Cảnh 3 (8s - 12s) – Sự cố bất ngờ & Sự xuất hiện của Momi:
+   * Hình ảnh: Đèn trong bếp chớp tắt. Chuột Bão lén lút thả đĩa sushi cháy đen, vi mốc và bom đếm giờ lên băng chuyền! Otty hoảng hốt cuống cuồng. Đúng lúc đó, Mèo Momi nhảy phắt lên bàn bếp, ngoắc đuôi bình tĩnh chỉ tay về phía thùng rác.
+   * Lời thoại: "Cố lên Otty! Tớ sẽ hỗ trợ cậu dọn dẹp bọn chúng!"
+* Cảnh 4 (12s - 15s) – Lời thề của Otty & Bắt đầu Game:
+   * Hình ảnh: Otty buộc chặt chiếc khăn quấn đầu tập sự, ánh mắt rực cháy quyết tâm. Cửa tiệm mở tung đón vị khách đầu tiên.
+   * Lời thoại: "Tớ nhất định sẽ bảo vệ tiệm ăn của Ông! Bắt đầu làm việc thôi!"
+   * (Màn hình chuyển mượt sang Level 1: Ngày Đầu Đi Làm)
+
+
+2. TÓM TẮT DỄ HIỂU CHO DỰ ÁN
+Truyền thuyết tiệm ăn: Sau khi Ông nội qua đời, tiệm sushi gia truyền của chú Rái cá Otty rơi vào cảnh ế ẩm. Nhân cơ hội này, Cáo Vulpes (chủ tập đoàn ẩm thực công nghiệp VulpesCorp) sai tay sai Chuột Bão lén thả sushi mốc, dị vật và bom lên băng chuyền nhằm bôi nhọ uy tín, ép Otty phải bán lại cửa tiệm.
+Không khoanh tay chịu chết, Otty cùng cô bạn Mèo Momi đứng lên nhận nhiệm vụ: Phản xạ cực nhanh để ném sạch đĩa hỏng vào thùng rác, giữ lại món ngon phục vụ thực khách, quyết tâm vượt qua 30 thử thách để khôi phục danh tiếng tiệm sushi 5 sao gia truyền!
+CHƯƠNG 4. GAMEPLAY DESIGN
+ Gameplay Core Loop
+
+
+Băng chuyền trôi 
+	↓
+	↓ 
+	Lọc rác/bẫy/bom/sushi hỏng
+	Kéo Order xuống Bàn Order 
+	↓
+	↓
+	 Giữ vệ sinh
+	Ghép món (Merge): Kéo 2 hoặc 3 đĩa cùng loại vào 1 ô ở Bàn Order để tạo món 2★ hoặc 3★. 
+	
+
+	↓
+	
+
+	Nổ Combo 
+	
+
+
+
+4.6 Hệ thống lỗi của Sushi (Defect System)
+Hệ thống phân loại lỗi độc bản làm nên sự đặc trưng của Ottershi, được thiết kế chia theo 5 Nhóm Lỗi (Categories A–E) kết hợp với 3 Cấp Độ Tinh Vi (Classes C1–C3) để tăng tính đa dạng và chiều sâu quan sát:
+A. LỖI NGUYÊN LIỆU (INGREDIENT DEFECTS)
+Liên quan trực tiếp đến chất lượng nguyên liệu cấu thành món ăn.
+* Cá đổi màu: Cá hồi ngả xám tro, cá ngừ tái màu (C1/C2).
+* Cơm bị cháy: Vắt cơm sushi dính xém đen hoặc sạm màu ở đáy (C1).
+* Rong biển rách: Lá Nori bọc sushi bị mẻ hoặc rách mảng lộ cơm (C1/C2).
+* Wasabi bị thiếu: Món yêu cầu wasabi nhưng bị bỏ trống (C2).
+* Sai loại rau: Dùng nhầm lá tía tô thay vì xà lách, lát ớt đỏ thay vì cà chua bi (C2/C3).
+B. LỖI CHẾ BIẾN (PREPARATION DEFECTS)
+Xuất phát từ quá trình thao tác tay nghề bếp xập xệ.
+* Thiếu topping: Gunkan Ikura bị thiếu trứng, Maki thiếu hạt mè trang trí (C2).
+* Sai topping: Rắc hạt tiêu đen thay vì hạt mè, rưới xốt tương cà thay vì tương ớt (C2/C3).
+* Sai kích thước: Miếng cá quá siêu nhỏ hoặc vắt cơm to bất thường (C2/C3).
+* Sai số lượng: Cuộn Maki chỉ có 3 miếng thay vì tiêu chuẩn 4 miếng (C2).
+* Cắt cá lệch: Lát cá Sashimi bị cắt vắt chéo thô ráp, không đều mép (C2).
+* Cuộn sushi không chặt: Cuộn California Roll bị bung xòe nhân out ra ngoài (C1/C2).
+C. LỖI TRÌNH BÀY (PRESENTATION DEFECTS)
+Liên quan đến quy chuẩn vệ sinh và thẩm mỹ đĩa ăn.
+* Đĩa bẩn: Đĩa dính vết xốt lem nhem hoặc vệt mỡ nham nhở (C1/C2).
+* Đĩa nứt: Đĩa sứ bị mẻ viền hoặc nứt đường chéo (C1).
+* Trang trí sai: Đặt nhầm hoa lau, lát chanh héo rủ (C2/C3).
+* Món bị lệch: Miếng Nigiri bị xô xệch đổ ngang ngửa ra khỏi trung tâm đĩa (C1/C2).
+* Thiếu lá trang trí: Thiếu vách ngăn lá tía tô/lá trúc xanh chuẩn Nhật (C2).
+* D. DỊ VẬT ĐẶC BIỆT (HAZARD / FOREIGN OBJECTS)
+Nhóm lỗi hiếm, xuất hiện từ các Phase sau (Level 18+). Tỷ lệ xuất hiện thấp nhưng đe dọa trực tiếp đến chuỗi Thắng.
+* Danh mục Dị vật: Vỏ trứng giòn, xương cá cắm trên thịt, cọng rác/rong vụn, mảnh nhựa trong, sạn nhỏ.
+* Hậu quả Gameplay: Nếu không soi thấy mà trót KEEP giao cho khách → Khách nuốt phải dị vật sẽ Khiếu nại lập tức, trừ cực nặng điểm Vàng, làm ngắt chuỗi Combo Streak và làm sụt giảm nghiêm trọng Thanh Vệ Sinh.
+
+
+
+
+4.7 Combo System
+Combo là phần thưởng dành cho người chơi xử lý liên tiếp các quyết định chính xác.
+* Combo ×5: +5% điểm.
+* Combo ×10: +10% điểm.
+* Combo ×20: +20% điểm.
+* Combo ×30: +30% điểm và hiệu ứng đặc biệt.
+Khi đạt các mốc lớn, Ottershi sẽ có hoạt ảnh riêng như tung sushi, xoay dao hoặc tung Crab Coins lên không trung, tạo cảm giác phấn khích.
+
+
+4.8 Accuracy System
+
+
+3. MỨC ĐẠT YÊU CẦU ĐỂ QUA MÀN (KIỂM TRA CUỐI MÀN)
+* Chặng 1 (Dễ): Yêu cầu 90% - 92%.
+* Chặng 2 (Trung bình): Yêu cầu 93% - 95%.
+* Chặng 3 (Khó): Yêu cầu 94% - 95%.
+* Chặng 4 (Thử thách / Trùm): Yêu cầu 95% - 98% (Màn 30: Tối thiểu 98%)
+
+
+CHƯƠNG 5. LEVEL DESIGN
+5.3 Thiết kế 30 màn chơi
+Level 1: Ngày Đầu Đi Làm (First Day)
+* Target: 500 Vàng.
+* Cơ chế: Băng chuyền trôi chậm, chưa có Order.
+* Visual Fault (Lỗi C1): Sushi cháy đen, mốc xanh, ruồi bay.
+* Gameplay: Học thao tác KEEP (để đĩa tốt trôi qua) và TRASH (vuốt đĩa hỏng vào thùng rác to ở góc).
+* Quest 3 Sao:
+   1. Score > 500
+   2. Accuracy > 90% (Không ném trượt rác)
+   3. Lọc sạch 100% đĩa hỏng.
+Level 2: Rong Biển Mẻ & Phạt Vệ Sinh
+* Target: 700 Vàng.
+* Cơ chế: Thêm Sushi Cuộn (Maki). Giới thiệu Cơ chế Ném Trượt (Miss): Vuốt chệch thùng rác -50đ Vệ Sinh.
+* Visual Fault (Lỗi C1): Rong biển rách miếng to, cơm cháy xém.
+* Gameplay: Học cách căn lực vuốt chính xác vào miệng Thùng Rác, thả ra khi chưa tới thùng rác cũng bị mất điểm vệ sinh( sushi rơi ra ngoài thùng rác).
+* Quest 3 Sao:
+   1. Score > 700
+   2. Không ném trượt rác quá 2 lần
+   3. Điểm Vệ Sinh  90%.
+Level 3: Băng Chuyền Giật Cục
+* Target: 1,000 Vàng.
+* Cơ chế: Băng chuyền trôi 2 giây lại giật khựng 0.5 giây. Tốc độ xuất hiện đĩa tăng nhẹ.
+* Visual Fault (Lỗi C1): Cơm mốc xanh, bơ thâm viền to.
+* Gameplay: Căn nhịp khựng của băng chuyền để quan sát kỹ viền bơ/cơm mốc và nhanh tay gạt rác trước khi băng chuyền giật bắn đĩa ra khỏi màn hình.
+* Quest 3 Sao:
+   * Score > 1,000
+   * Giao thành công 15 đĩa chuẩn
+   * Điểm Vệ Sinh 90%
+Level 4: Tang Tốc (Speed Up)
+* Target: 1.300 Vàng.
+* Cơ chế: Tốc độ tăng dần theo thời gian trong cùng một level (Bắt đầu: 3.0s/đĩa → Sau 30s: 2.5s/đĩa → 30s cuối: 2.2s/đĩa; giữ nguyên hướng chạy).
+* Visual Fault (Lỗi C1): Tổng hợp các lỗi thị giác C1 đã học (Cá đổi màu, đĩa nứt, ruồi bay/sâu bò).
+* Gameplay: Không có mechanic mới, tập trung kiểm tra khả năng phản xạ và mức độ thuần thục thao tác KEEP / TRASH khi nhịp độ màn chơi đẩy lên nhanh dần.
+* Quest 3 Sao:
+   * Score > 1.300
+   * Trash > 15 đĩa lỗi.
+   * Accuracy > 94% và không có Swipe Miss (Không vuốt trượt/thả hỏng).
+   * Level 5: Đơn Hàng Đầu Tiên (First Order)
+* Target: Hoàn thành 5 Order (hoặc 1.500 Vàng).
+* Cơ chế: Order Board (Bảng Gọi Món) xuất hiện. Băng chuyền chạy ổn định từ Trái → Phải với tốc độ 2.5s/đĩa, không đảo chiều, không tăng tốc.
+* Visual Fault (Lỗi C1): Các loại lỗi C1 tổng hợp (Sushi biến màu, đĩa nứt, dính ruồi).
+* Gameplay: Người chơi kết hợp giữa việc quan sát Order Board (yêu cầu Salmon Nigiri 1★) và kiểm soát đĩa trên băng chuyền: KEEP món đúng yêu cầu để trả hàng cho khách, đồng thời TRASH chính xác các đĩa hỏng.
+* Tutorial (Hướng dẫn):
+   * Bảng Order hiện lên: "Khách đang gọi Salmon Nigiri!"
+   * Chỉ dẫn thao tác: "Hãy giữ đúng món yêu cầu và loại bỏ món hỏng vào thùng rác."
+* Quest 3 Sao:
+   * ★: Hoàn thành 3 Order.
+   * ★★: Hoàn thành 5 Order.
+   * ★★★: Hoàn thành 5 Order + Accuracy > 93%.
+Level 6: Hai Nhiệm Vụ (Two Tasks)
+* Target: Hoàn thành 7 Order (hoặc 1.800 Vàng).
+* Cơ chế: Tần suất đĩa lỗi tăng cao. Băng chuyền 1 làn chạy với tốc độ ban đầu 2.3s/đĩa, mỗi 20 giây tăng tốc lên 2.0s/đĩa, giữ nguyên hướng chạy. Bảng Order tự động thay đổi món ăn mới ngay sau mỗi lần phục vụ thành công (vẫn là món 1★).
+* Visual Fault (Lỗi C1): Tổng hợp các lỗi C1 xuất hiện với tần suất dầy đặc hơn.
+* Gameplay: Đẩy mạnh áp lực phân chia sự chú ý của người chơi. Không thể chỉ tập trung tìm món theo Order mà buộc phải liên tục quan sát và xử lý lượng đĩa rác đang trôi dồn dập trên băng chuyền.
+* Quest 3 Sao:
+   * ★: Hoàn thành 5 Order.
+   * ★★: Hoàn thành 7 Order.
+   * ★★★: Hoàn thành 7 Order + lọc 100% đĩa lỗi (không bỏ sót đĩa hỏng nào).
+Level 7: Hai Làn Băng Chuyền (Two Lanes)
+* Target: Hoàn thành 7 Order (hoặc 2.000 Vàng).
+* Cơ chế: 2 băng chuyền song song (Lane 1 & Lane 2) cùng chạy từ Trái → Phải với tốc độ bằng nhau 2.3s/đĩa, không đảo chiều. Order có thể xuất hiện ở bất kỳ lane nào.
+* Visual Fault: Lỗi C1 + Lỗi C2 nhẹ (Cá đổi màu, đĩa nứt, dính ruồi/sâu, vết bẩn nhẹ).
+* Gameplay: Người chơi mở rộng tầm nhìn để kiểm soát cả 2 làn băng chuyền cùng lúc. Đòi hỏi khả năng đảo mắt nhanh để bắt đúng món Order xuất hiện ở Lane 1 hoặc Lane 2, đồng thời kịp thời lọc đĩa rác trên cả hai làn.
+* Quest 3 Sao:
+   * ★: Hoàn thành 5 Order.
+   * ★★: Hoàn thành 7 Order.
+   * ★★★: Hoàn thành Order ở cả 2 lane + Accuracy > 93%.
+
+
+Level 8: Chuyển Làn Băng Chuyền (Lane Shift)
+* Target: Hoàn thành 6 Order (hoặc 2.200 Vàng).
+* Cơ chế: Chuyển làn cố định (Lane Shift). Đĩa từ Lane 1 có thể chuyển sang Lane 2 tại một điểm giao cố định giữa màn hình. Băng chuyền 2 làn chạy cùng chiều với tốc độ 2.2s/đĩa. Bảng Order hiển thị tối đa 2 món.
+* Visual Fault: Lỗi C1 + Lỗi C2 nhẹ (Cá đổi màu, đĩa nứt, vết bẩn/khói nhẹ).
+* Gameplay: Đòi hỏi người chơi phải tính toán đường đi của đĩa. Đĩa tốt hoặc đĩa rác từ Lane 1 có thể bất ngờ rẽ nhánh sang Lane 2, thay đổi vị trí đón/vứt đĩa dự kiến và yêu cầu phản xạ điều chỉnh tay chính xác.
+* Quest 3 Sao:
+   * ★: Hoàn thành 6 Order.
+   * ★★: Hoàn thành 2 Order có món xuất hiện từ làn chuyển.
+   * ★★★: Không bỏ sót món Order nào sau khi chuyển làn.
+Level 9: Đơn Hàng Đôi (Double Order)
+* Target: Hoàn thành 8 Order (hoặc 2.500 Vàng).
+* Cơ chế: Double Order (Bảng gọi món kép). Mỗi Order yêu cầu rõ ràng 2 món ăn cùng lúc (ví dụ: Salmon Nigiri ⭐ & Tuna Maki ⭐). Băng chuyền 2 làn chạy cùng chiều với tốc độ 2.1s/đĩa, không đảo chiều.
+* Visual Fault: Lỗi C1 + Lỗi C2 (Cá đổi màu, đĩa nứt, bẫy ớt siêu cay, khói độc tím bốc mùi).
+* Gameplay: Đòi hỏi người chơi nâng cao khả năng quản lý ghi nhớ và phối hợp tay. Cần nhanh mắt nhặt đủ 2 món theo yêu cầu của đơn hàng trên cả 2 làn băng chuyền, đồng thời liên tục lọc các đĩa rác nguy hại C2.
+* Quest 3 Sao:
+   * ★: Hoàn thành 6 Order.
+   * ★★: Hoàn thành 8 Order.
+   * ★★★: Hoàn thành 3 Double Order liên tiếp (không làm hỏng hay đứt đoạn chuỗi đơn kép).
+Level 10: Booster Đảo Chiều (Booster: Reverse)
+* Target: Hoàn thành 6 Order (hoặc 2.800 Vàng).
+* Cơ chế: Booster 1 — Đảo Chiều (Reverse Belt) xuất hiện. Khi kích hoạt, cả 2 làn băng chuyền lập tức chạy ngược hướng (<-- ← ) trong 3 giây rồi tự động trở lại hướng ban đầu (--> →). Băng chuyền 2 làn chạy cùng chiều tốc độ 2.1s/đĩa. Bảng Order hiển thị 1–2 món.
+* Visual Fault: Lỗi C1 + Lỗi C2 (Cá đổi màu, đĩa nứt, bẫy ớt siêu cay, khói độc tím).
+* Gameplay: Người chơi học cách làm chủ Booster đầu tiên để xử lý các tình huống nguy cấp. Khi đĩa Order sắp trôi mất khỏi tầm với ở cuối băng chuyền, kích hoạt Reverse để kéo đĩa quay trở lại quầy phục vụ.
+* Tutorial (Hướng dẫn):
+   * Khi một món Order tiến sát mép ngoài màn hình: "Món ăn sắp mất!"
+   * Chỉ dẫn thao tác: "Chạm nút Reverse để kéo băng chuyền quay lại!"
+* Quest 3 Sao:
+   * ★: Hoàn thành 6 Order.
+   * ★★: Dùng Booster Reverse thành công ít nhất 1 lần.
+   * ★★★: Dùng Reverse cứu thành công món Order đặc biệt sắp trôi mất.
+Level 11: Đơn Hàng Ngẫu Nhiên (Random Order)
+* Target: Hoàn thành 7 Order (hoặc 3.000 Vàng).
+* Cơ chế: Random Order (Bảng gọi món ngẫu nhiên). Đơn hàng xuất hiện ngẫu nhiên giữa món 1★ (Món A) hoặc món 2★ (Món B), tối đa 2 món per order. Băng chuyền 2 làn chạy cùng chiều, tốc độ tăng dần từ 2.0s → 1.7s/đĩa.
+* Visual Fault: Lỗi C2 xuất hiện rõ và tần suất dầy hơn.
+* Gameplay: Đòi hỏi người chơi thích ứng linh hoạt với các loại món ăn có phẩm cấp khác nhau. Khi đơn hàng yêu cầu món 2★, người chơi phải nhận diện chính xác món 2★ trên băng chuyền hoặc chuẩn bị thao tác gộp món trên Order Table, đồng thời giữ tập trung cao độ trước nhịp độ tăng tốc nhanh dần của đĩa rác C2.
+* Quest 3 Sao:
+   * ★: Hoàn thành 7 Order.
+   * ★★: Hoàn thành 2 Order có món 2★ (⭐⭐).
+   * ★★★: Accuracy  94%.
+Level 12: Băng Chuyền Ziczac (Zigzag Belt)
+* Target: Hoàn thành 7 Order (hoặc 3.200 Vàng).
+* Cơ chế: Băng Chuyền Ziczac (Zigzag Belt) xuất hiện. Đĩa sushi trôi uốn lượn theo đường gấp khúc chữ Z dọc màn hình. Tốc độ ổn định 2.0s/đĩa. Bảng Order yêu cầu 2 món.
+* Visual Fault: Lỗi C2 Gameplay: Người chơi làm quen với quỹ đạo trôi gấp khúc của đĩa thay vì đường thẳng đơn thuần. Quỹ đạo Ziczac làm đổi hướng di chuyển của đĩa liên tục, đòi hỏi người chơi phải điều chỉnh điểm đặt tay căn góc vuốt rác và gắp món chuẩn xác hơn.
+* Quest 3 Sao:
+   * ★: Hoàn thành 7 Order.
+   * ★★: Trash >= 12 đĩa lỗi.
+   * ★★★: Accuracy >= 95%.
+Level 13: Booster Đóng Băng (Booster: Freeze)
+* Target: Hoàn thành 8 Order (hoặc 3.500 Vàng).
+* Cơ chế: Booster 2 — Đóng Băng (Freeze) xuất hiện. Khi kích hoạt, toàn bộ băng chuyền lập tức dừng hoạt động/đóng băng trong 5 giây để người chơi xử lý tình huống. Băng chuyền dạng 2 lane Zigzag uốn lượn. Bảng Order yêu cầu 2 món 2 sao
+*  Visual Fault: Lỗi C2 
+* Gameplay: Người chơi học cách sử dụng Booster Đóng Băng để kiểm soát không gian và thời gian khi bị quá tải. Kích hoạt Freeze giúp tạm dừng nhịp trôi dồn dập, tạo khoảng trống tĩnh 5 giây để quan sát, phân loại đĩa rác C2 và chọn đúng 2 món ăn theo Order.
+* Tutorial (Hướng dẫn):
+   * Khi một đợt đĩa lỗi dầy đặc và món Order tràn ra cùng lúc: "Quá nhiều thứ đang tới!"
+   * Chỉ dẫn thao tác: "Chạm nút Freeze để có thêm thời gian xử lý!"
+* Quest 3 Sao:
+   * ★: Hoàn thành 8 Order.
+   * ★★: Sử dụng Booster Freeze thành công.
+   * ★★★: Dùng Freeze để hoàn thành một Order 2 món.
+Level 14: Booster Kính Lúp (Booster: Magnifier)
+* Target: Hoàn thành 8 Order (hoặc 3.800 Vàng).
+* Cơ chế: Booster 3 — Kính Lúp (Magnifying Glass) xuất hiện. Khi kích hoạt, toàn bộ đĩa lỗi trên màn hình sẽ tự động phát sáng nổi viền đỏ cảnh báo trong 5 giây. Băng chuyền dạng 2 lane Zigzag uốn lượn với tốc độ 1.8s/đĩa. Bảng Order yêu cầu 2 món.
+* Visual Fault: Lỗi C2 tinh vi (Mè đen chuẩn ↔ Tiêu đen lỗi ngụy trang, vết rạn siêu nhỏ trên đĩa, mốc vi mô).
+* Gameplay: Người chơi làm quen với cơ chế nhận diện các lỗi thị giác ngụy trang siêu nhỏ. Sử dụng Kính Lúp giúp nhanh chóng soi ra đĩa rác bị che mắt, tránh việc bấm nhầm hoặc bỏ sót lỗi khi băng chuyền trôi với tốc độ cao.
+* Tutorial (Hướng dẫn):
+   * Khi xuất hiện đĩa có lỗi ngụy trang khó phân biệt bằng mắt thường: "Lỗi ngụy trang rất khó thấy!"
+   * Chỉ dẫn thao tác: "Bật Kính Lúp để làm sáng viền đỏ toàn bộ đĩa hỏng!"
+* Quest 3 Sao:
+   * ★: Hoàn thành 8 Order.
+   * ★★: Kích hoạt Booster Kính Lúp thành công.
+   * ★★★: Trash > 5 đĩa lỗi trong khoảng thời gian 5 giây Kính Lúp đang hoạt động.
+Level 15: Booster Rái Cá Phụ Bếp 
+* Target: Hoàn thành 8 Order (hoặc 4.000 Vàng).
+* Cơ chế: Booster 4 — Rái Cá Phụ Bếp xuất hiện. Khi kích hoạt, chú Rái Cá Phụ Bếp sẽ lao ra tự động dọn sạch toàn bộ đĩa hỏng, bom và rác nguy hại đang có trên màn hình trong chớp mắt. Băng chuyền 2 lane ngược chiều (--> --> --> và <-- <-- <--) chạy với tốc độ 1.8s/đĩa. Bảng Order yêu cầu 2 món (1 sao - 2 sao) .
+* Visual Fault: Đợt bùng nổ Hazard tổng hợp dồn dập (Bom hẹn giờ, đĩa nổ, bẫy ớt, khói độc).
+* Gameplay: Người chơi trải nghiệm công cụ "cứu nguy" tối thượng khi tình huống vượt quá tầm kiểm soát. Thích hợp để giải phóng mặt bằng ngay lập tức khi cả 2 làn ngược chiều tràn ngập Hazard và đĩa hỏng, giúp người chơi tập trung trả các Order cấp cao (2 sao).
+* Tutorial (Hướng dẫn):
+   * Khi xuất hiện đợt Hazard (8 vật phẩm nguy hiểm) dồn dập tràn ngập cả 2 làn: "Quá nhiều nguy hiểm! Gọi Phụ Bếp ngay!"
+   * Chỉ dẫn thao tác: "Chạm nút Otter Chef để chú Rái Cá dọn sạch toàn bộ bẫy và rác trên màn hình!"
+* Quest 3 Sao:
+   * ★: Hoàn thành 8 Order.
+   * ★★: Sử dụng Booster Otter Chef thành công.
+   * ★★★: Dọn sạch toàn bộ đợt Hazard bằng Booster Otter Chef.
+Level 16: Tốc Độ Biến Thiên (Variable Speed)
+* Target: Hoàn thành 9 Order (hoặc 4.200 Vàng).
+* Cơ chế: Tốc độ thay đổi linh hoạt theo đợt (Variable Speed Belt). Băng chuyền 2 lane ngược chiều chạy theo chu kỳ biến thiên tốc độ: 2.0s → 1.6s → 2.2s → 1.5s/đĩa. Mỗi trạng thái kéo dài 8–10 giây và có tín hiệu hiệu ứng (Visual FX/Sound) báo trước ngay trước khi thay đổi nhịp độ.
+* Visual Fault: Lỗi C2 dầy đặc Gameplay: Thử thách khả năng làm chủ nhịp độ và căn thời điểm thao tác của người chơi. Tốc độ băng chuyền liên tục giật nhịp nhanh/chậm bất ngờ khiến điểm đón đĩa và nhịp vuốt TRASH bị xáo trộn, đòi hỏi sự tập trung quan sát tín hiệu báo trước để điều chỉnh phản xạ kịp thời.
+* Order Board: 2 món per order, món 2★ xuất hiện với tần suất cao hơn.
+* Quest 3 Sao:
+   * ★: Hoàn thành 9 Order.
+   * ★★: Đạt Combo x5.
+   * ★★★: Accuracy  95%.
+Level 17: Thanh Tra Mei 
+* Target: Đạt 4.500 Vàng (Score Target).
+* Cơ chế: Trận Đấu Boss: Thanh Tra Mei (Boss Mei). Boss Mei xuất hiện và liên tục ném các đĩa bẫy/rác trực tiếp vào băng chuyền. Băng chuyền 2 lane ngược chiều (--> --> --> --> và <-- <-- <-- <--) chạy ở tốc độ bình thường 1.7s/đĩa.
+* Boss Attack (Đòn tấn công của Boss):
+   * Mei ném ngẫu nhiên: Đĩa trống, Đĩa nhựa, Đĩa giả.
+   * Khi ném đòn tấn công, tốc độ băng chuyền đẩy lên 1.2s/đĩa trong 4 giây, sau đó hạ về 1.7s/đĩa như bình thường.
+* Visual Fault: Đĩa rác do Boss Mei ném xuống kết hợp cùng các lỗi C2 dầy đặc trên băng chuyền.
+* Gameplay: Thử thách khả năng chịu áp lực và phản xạ xử lý chướng ngại vật dồn dập. Người chơi phải vừa tập trung trả các Order cấp cao, vừa cảnh giác ném TRASH toàn bộ các đĩa rác/bẫy do Mei tung ra trong các đợt tăng tốc đột ngột.
+* Order Board: 2 món per order, tập trung vào các món 2★ 
+* Quest 3 Sao:
+   * ★: Đạt Score Target (4.500 Vàng).
+   * ★★: Trash toàn bộ đĩa rác do Boss Mei ném ra.
+   * ★★★: Accuracy 95%.
+Level 18: Giới Thiệu Lỗi C3 
+* Target: Hoàn thành 8 Order (hoặc 4.800 Vàng).
+* Cơ chế: Giới thiệu loại Lỗi C3 (C3 Intro) — Mức độ lỗi siêu tinh vi (ví dụ: Vi mốc trắng lẩn khuất trên sốt mayonnaise). Băng chuyền 2 lane ngược chiều (--> --> --> --> và <-- <-- <-- <--) chạy ở tốc độ 1.6s/đĩa. Bảng Order yêu cầu 2 món, có bao gồm món 2★ .
+* Visual Fault: Lỗi C3 xuất hiện (Vi mốc trắng trên nước sốt, vết nứt ngầm cực nhỏ, hoặc biến chất dạng phân tử tinh vi khó phát hiện bằng mắt thường).
+* Gameplay: Thử thách kiểm tra độ tinh mắt tối đa của người chơi. Đòi hỏi sự tập trung cao độ để nhận diện những điểm bất thường cực nhỏ trước khi đĩa trôi qua khu vực phục vụ.
+* Tutorial :
+   * Khi một đĩa mang lỗi C3 được đẩy ra với tốc độ chậm hơn bình thường để người chơi chú ý: "Không phải lỗi nào cũng nhìn thấy ngay..."
+   * Chỉ dẫn thao tác: "Hãy quan sát thật kỹ bề mặt món ăn để tìm ra các dấu hiệu vi mốc/bất thường ẩn giấu!"
+* Quest 3 Sao:
+   * ★: Hoàn thành 8 Order.
+   * ★★: Trash > 5 đĩa lỗi C3 chính xác.
+   * ★★★: Không để bất kỳ đĩa lỗi C3 nào lọt tới khách
+Level 19: Bom Hẹn Giờ (Bomb Hazard)
+* Target: Hoàn thành 8 Order (hoặc 5.000 Vàng).
+* Cơ chế: Hazard: Bom Hẹn Giờ (Bomb) chính thức xuất hiện với thời gian đếm ngược 8 giây. Nếu hết giờ mà không được xử lý, bom sẽ phát nổ và gây phạt điểm/trừ máu. Băng chuyền 2 lane ngược chiều (--> --> --> --> và <-- <-- <-- <--) tăng tốc từ 1.6s lên 1.4s/đĩa. Bảng Order yêu cầu 2 món 2 sao
+* Visual Fault: Lỗi C3 kết hợp với các quả Bom hẹn giờ nhấp nháy đỏ liên tục trên băng chuyền.
+* Gameplay: Thử thách đỉnh cao về quản lý thời gian và phân bổ sự chú ý. Người chơi buộc phải cân nhắc liên tục giữa việc gắp món theo Order để phục vụ khách và việc kéo/xử lý bom trước khi hết 8 giây, tạo áp lực nghẹt thở khi hai nhiệm vụ diễn ra song song.
+* Quest 3 Sao:
+   * ★: Hoàn thành 8 Order.
+   * ★★: Gỡ/xử lý thành công > 3 quả bom.
+   * ★★★: Không để bất kỳ quả bom nào phát nổ trong suốt màn chơi.
+.Level 20: Bậc Thầy Đóng Băng (Freeze Master)
+* Target: Hoàn thành 8 Order (hoặc 5.200 Vàng).
+* Cơ chế: Giới thiệu tình huống tốc độ cao và sử dụng Freeze. Băng chuyền 2 lane chạy ngược chiều (Lane 1: --> --> --> --> --> và Lane 2: <-- <-- <-- <-- <--). Tốc độ tăng tiến qua 3 giai đoạn:
+   * 0–15s: 1.8s/đĩa
+   * 15–30s: 1.5s/đĩa
+   * 30s trở đi: 1.2s/đĩa (có hiệu ứng cảnh báo/nhấp nháy ngay trước khi tăng tốc).
+* Visual Fault: Lỗi C2 kết hợp một lượng nhỏ Lỗi C3 siêu tinh vi.
+* Gameplay: Thử thách kiểm soát sự hoảng loạn khi băng chuyền lao đi với tốc độ cực nhanh (1.2s/đĩa). Đây là màn chơi bắt buộc người chơi phải thuần thục kỹ năng kích hoạt Booster Đóng Băng để giành lại quyền kiểm soát tình hình.
+* Order Board: Yêu cầu 2 món, các món 2★ ($\star\star$) xuất hiện thường xuyên hơn (Ví dụ: Salmon Nigiri 1sao & Tuna Maki 2 sao).
+* Booster: 🧊 Freeze (Tạm dừng toàn bộ băng chuyền trong 5 giây).
+* Tutorial (Hướng dẫn):
+   * Khi băng chuyền đạt ngưỡng tốc độ 1.2s/đĩa: "Băng chuyền đang chạy quá nhanh!"
+   * Chỉ dẫn thao tác: "Dùng FREEZE để dừng băng chuyền và xử lý các món đang tới." (Màn chơi bắt buộc sử dụng Freeze).
+* Quest 3 Sao:
+   * ★: Hoàn thành 8 Order.
+   * ★★: Sử dụng Freeze đúng lúc khi băng chuyền đạt tốc độ cao.
+   * ★★★: Hoàn thành 1 Order trong thời gian Freeze mà không để sót đĩa lỗi nào.
+Level 21: Kiểm Soát Tốc Độ (Speed Control)
+* Target: Hoàn thành 9 Order (hoặc 5.800 Vàng).
+* Cơ chế: Tự chủ thời điểm đóng băng (Speed Control). Băng chuyền 2 lane ngược chiều (Lane 1: --> --> --> --> --> và Lane 2: <-- <-- <-- <-- <--) thay đổi tốc độ liên tục theo chu kỳ: $1.8 → 1.5  → 1.2 →1.5 → 1.0 \rightarrow 1.8s/đĩa. Mỗi mức tốc độ duy trì khoảng 6–8 giây. Không còn sự trợ giúp hay tutorial chỉ dẫn từng bước.
+* Visual Fault: Kết hợp Lỗi C2 và Lỗi C3 tinh vi xuất hiện đan xen.
+* Gameplay: Thử thách kỹ năng quản lý nhịp độ và tư duy chiến thuật tự thân. Người chơi phải tự đặt câu hỏi đánh giá tình hình: "Bây giờ mình còn kiểm soát được không?" hay "Hay nên dùng Freeze?", tránh lãng phí Booster ở những nhịp chậm và biết cách kích hoạt đúng lúc ở các ngưỡng tốc độ nghẹt thở (1.0s/đĩa).
+* Order Board: Yêu cầu 2 món kết hợp (1sao 2 sao)
+* Quest 3 Sao:
+   * ★: Hoàn thành 9 Order.
+   * ★★: Sử dụng Freeze trong đúng giai đoạn tốc độ cao (1.0s hoặc 1.2s/đĩa).
+   * ★★★: Hoàn thành màn chơi với Accuracy  95%.
+Level 22: Ba Làn Băng Chuyền (Three Belts)
+* Target: Hoàn thành 9 Order (hoặc 6.200 Vàng).
+* Cơ chế: 3 Băng Chuyền Đồng Thời (Three Belts). Bàn chơi xuất hiện thêm làn thứ 3, tạo bước nhảy vọt về độ phức tạp và không gian quan sát. Cấu trúc và tốc độ khởi đầu:
+   * Lane 1 (-->): 1.7s/đĩa →Tăng lên 1.4s sau 25 giây.
+   * Lane 2 (<-- ): 1.8s/đĩa  → Tăng lên 1.5s sau 25 giây.
+   * Lane 3 (--> ): 1.6s/đĩa  → Tăng lên 1.3s sau 25 giây.
+* Visual Fault: Chủ yếu là Lỗi C2, kèm theo sự xuất hiện rải rác của Lỗi C3 siêu tinh vi.
+* Gameplay: Thử thách sự bao quát không gian và khả năng chia sẻ sự chú ý trên diện rộng. Người chơi phải quản lý tới 3 hướng trôi của đĩa sushi với các nhịp tốc độ nhanh chậm khác nhau, đòi hỏi phân bổ tầm nhìn linh hoạt giữa các lane để không bỏ sót món hay dính bẫy rác.
+* Order Board: Yêu cầu tối đa 3 món (Ví dụ: Salmon 2 sao, Tuna 1sao , Ebi 1sao ).
+* Quest 3 Sao:
+   * ★: Hoàn thành 9 Order.
+   * ★★: Lấy thành công ít nhất 1 món từ cả 3 lane băng chuyền.
+   * ★★★: Không để món Order nào bị trôi khỏi màn hình (Bảo toàn tuyệt đối Order).
+
+
+LEVEL 23 — ĐẢO CHIỀU LÀN RIÊNG BIỆT (LANE REVERSAL)
+* Target: Hoàn thành 10 Order (hoặc 6.800 Vàng).
+* Cơ chế: Lần đầu tiên các băng chuyền đổi hướng độc lập. Hệ thống 3 lane thay đổi chiều chạy theo thời gian:
+   * Ban đầu (0–10s): Lane 1 xuôi, Lane 2 ngược, Lane 3 xuôi.
+   * Sau 10 giây: Lane 1 đổi thành ngược, Lane 2 giữ nguyên ngược, Lane 3 giữ nguyên xuôi.
+   * Giai đoạn tiếp theo: Lane 1 giữ nguyên ngược, Lane 2 đổi thành xuôi, Lane 3 giữ nguyên xuôi.
+   * Quy tắc an toàn: Mỗi lần chỉ có duy nhất 1 lane đổi hướng. Trước khi đổi chiều, lane đó sẽ nhấp nháy, hiển thị tín hiệu cảnh báo trong khoảng 1 giây (không gây bất ngờ ngẫu nhiên).
+* Visual Fault: Kết hợp phức tạp giữa Lỗi C2 và Lỗi C3 siêu tinh vi.
+* Gameplay: Thử thách khả năng thích ứng hướng nhìn và dự đoán luồng đĩa di chuyển. Khi một lane bất ngờ đảo chiều chạy theo hướng ngược lại, điểm đón món và điểm vuốt rác của người chơi sẽ bị lệch nhịp, đòi hỏi phản xạ nhanh để điều khiển thao tác gắp đúng hướng mới.
+* Order Board: Yêu cầu 3 món, có thể xuất hiện tổ hợp cao cấp gồm 1 sao + 2 sao + 3 sao.
+* Quest 3 Sao:
+   * ★: Hoàn thành 10 Order.
+   * ★★: Hoàn thành phục vụ các món Order lấy từ cả 3 lane khác nhau.
+   * ★★★: Accuracy 96%.
+
+
+LEVEL 24 — BĂNG CHUYỀN SƠN SƯƠNG (FOG BELT)
+* Target: Hoàn thành 10 Order (hoặc 7.200 Vàng).
+* Cơ chế: Vùng che khuất (Fog Area) xuất hiện. Một đoạn giữa của mỗi băng chuyền đi xuyên qua khu vực hơi nước dày đặc (xuôi [ FOG ] xuôi hoặc ngược [ FOG ] ngược).
+   * Đặc điểm trong vùng Fog: Món ăn bị mờ khó nhìn, các lỗi C3 cực kỳ khó phát hiện, riêng Bom vẫn có thể nhìn thấy một phần tín hiệu đèn cảnh báo nhấp nháy mờ ảo.
+* Cấu trúc 3 băng chuyền:
+   * Lane 1: xuôi [FOG] xuôi
+   * Lane 2: ngược [FOG] ngược
+   * Lane 3: xuôi [FOG] xuôi
+* Tốc độ: 1.5 – 1.3 giây/đĩa.
+* Visual Fault: Lỗi C3 siêu tinh vi ẩn giấu bên trong các lớp sương mù dày đặc.
+* Gameplay: Thử thách trí nhớ ngắn hạn và phản xạ dự đoán. Người chơi cần quan sát và ghi nhớ trạng thái của đĩa thức ăn trước khi nó trôi vào vùng sương mù, đồng thời vẫn phải liên tục xử lý các món đang hiển thị ở vùng sáng bên ngoài.
+* Order Board: Yêu cầu 3 món với mức độ cao cấp từ 2 sao đến 3 sao.
+* Quest 3 Sao:
+   * ★: Hoàn thành 10 Order.
+   * ★★: Trash thành công 5 món lỗi C3.
+   * ★★★: Không để bất kỳ món lỗi C3 nào lọt qua vùng sương mù mà không được phát hiện hoặc xử lý đúng cách.
+LEVEL 25 — BOSS: MASTER RYU (THE SPEED MASTER)
+* Target: Hoàn thành 10 Order (hoặc 7.800 Vàng).
+* Cơ chế: Trận đấu Boss đầu tiên tập trung hoàn toàn vào nhịp độ và sự biến đổi hướng của băng chuyền. Hệ thống gồm 3 lane hoạt động độc lập.
+* Cấu trúc 3 băng chuyền:
+   * Lane 1: xuôi
+   * Lane 2: ngược
+   * Lane 3: xuôi
+* Boss Mechanic (Đòn tấn công của Master Ryu):
+   * Ryu kích hoạt máy tăng tốc siêu việt. Ngẫu nhiên một lane bất kỳ sẽ được chọn để tăng tốc đột ngột trong 4 giây (Ví dụ: Lane 1 xuôi bình thường, Lane 2 ngược bình thường, riêng Lane 3 xuôi tốc độ cao FAST!). Sau 4 giây, lane đó sẽ tự động hạ về tốc độ tiêu chuẩn.
+* Tốc độ:
+   * Mức bình thường (Normal): 1.5 giây/đĩa.
+   * Mức tăng tốc của Boss (Boss Speed): 0.9 giây/đĩa trong vòng 4 giây.
+* Visual Fault: Lỗi C3 kết hợp các bẫy Hazard và Bom nguy hiểm xuất hiện dồn dập trong các đợt tăng tốc.
+* Gameplay: Thử thách đỉnh cao về phản xạ và quản lý tài nguyên Booster. Khi Master Ryu bất ngờ kích hoạt siêu tốc độ cho một lane, người chơi phải quyết định cực nhanh: tự tay gắp món/vứt rác với cường độ cao hoặc kích hoạt ngay Booster Freeze để vô hiệu hóa sự hỗn loạn tạm thời này.
+* Order Board: Yêu cầu 3 món với mức độ cao cấp từ 2 sao đến 3 sao.
+* Quest 3 Sao:
+   * ★: Hoàn thành 10 Order.
+   * ★★: Xử lý thành công ít nhất 3 đợt tăng tốc do Boss Ryu gây ra.
+   * ★★★: Không để Bom nổ kết hợp giữ vững Accuracy $\ge 96%.
+LEVEL 26 — NHỊP ĐIỆU HỖN LOẠN (CHAOTIC RHYTHM)
+* Target: Hoàn thành 10 Order (hoặc 8.300 Vàng).
+* Cơ chế: Màn chơi tổng hợp không giới thiệu cơ chế mới, tập trung đẩy cao Game Feel và nhịp điệu bằng cách kết hợp toàn bộ những gì người chơi đã học. Hệ thống gồm 3 băng chuyền hoạt động song song (xuôi — ngược — xuôi).
+* Tốc độ theo nhịp điệu (Rhythm Speed): Băng chuyền biến thiên theo chu kỳ liên tục: 1.6 → 1.3  →  1.0 →  1.5 giây/đĩa (mỗi chu kỳ kéo dài khoảng 10 giây). Khi tốc độ tăng tốc, hiệu ứng âm thanh (Audio FX) và chuyển động (Animation) của băng chuyền cũng dồn dập theo nhịp.
+* Visual Fault: Tổng hợp toàn bộ các loại lỗi từ C1 + C2 + C3 xuất hiện đan xen.
+* Hazard: Xuất hiện đồng thời Đĩa hỏng, Rác bẩn và Bom hẹn giờ.
+* Gameplay: Thử thách kiểm tra phản xạ nhịp điệu và khả năng giữ bình tĩnh dưới áp lực cao độ. Sự thay đổi tốc độ theo chu kỳ âm thanh đòi hỏi người chơi phải hòa nhịp thao tác vuốt trượt thật chuẩn xác, không bị khớp trước cường độ dồn dập của các món ăn cao cấp và chướng ngại vật.
+* Order Board: Yêu cầu 3 món bao gồm đầy đủ tổ hợp 1 sao, 2 sao và 3 sao.
+* Quest 3 Sao:
+   * ★: Hoàn thành 10 Order.
+   * ★★: Đạt Combo  8.
+   * ★★★: Accuracy 96%.
+LEVEL 27  GIAO LỘ BĂNG CHUYỀN (CROSSOVER)
+* Target: Hoàn thành 10 Order (hoặc 8.800 Vàng).
+* Cơ chế: Cơ chế Crossover (Giao lộ băng chuyền) lần đầu tiên xuất hiện. Các lane có đường ray giao nhau hoặc hợp lưu (Ví dụ: Lane 1 xuôi nối nhánh sang Lane 2 ngược, tạo điểm chuyển làn tự động cho đĩa thức ăn). Một số món ăn khi trôi đến điểm này sẽ tự động đổi sang lane khác, đòi hỏi người chơi phải thay đổi điểm đón tay.
+* Cấu trúc 3 băng chuyền:
+   * Lane 1 (xuôi) giao nhánh sang Lane 2 (ngược)
+   * Lane 3 hoạt động độc lập theo chiều xuôi.
+* Tốc độ: 1.3 – 1.5 giây/đĩa.
+* Visual Fault: Kết hợp các lỗi C2 + C3 tinh vi xuất hiện xen kẽ.
+* Gameplay: Thử thách tư duy định hướng và khả năng phán đoán đường đi của vật thể. Khi các đĩa sushi chuyển hướng bất ngờ qua nút giao Crossover, người chơi không chỉ nhìn vị trí hiện tại mà phải tính toán quỹ đạo mới của món ăn để bắt nhịp phục vụ kịp thời.
+* Order Board: Yêu cầu 3 món với mức độ cao cấp từ 2 sao đến 3 sao 
+* Quest 3 Sao:
+   * ★: Hoàn thành 10 Order.
+   * ★★: Hoàn thành phục vụ các Order có chứa ít nhất một món đi qua nút giao Crossover.
+   * ★★★: Hoàn thành tổng cộng 3 Order đạt chuẩn 3 sao
+LEVEL 28  KIỂM TRA BOOSTER (BOOSTER TEST)
+* Target: Hoàn thành 10 Order (hoặc 9.200 Vàng).
+* Cơ chế: Màn chơi tổng hợp chuyên sâu để đánh giá khả năng sử dụng Booster. Không giới thiệu cơ chế mới, tập trung vào việc quản lý chiến thuật khi đối mặt với 4 làn sóng thử thách khác nhau.
+* Cấu trúc 3 băng chuyền:
+   * Lane 1: xuôi
+   * Lane 2: ngược
+   * Lane 3: xuôi
+* Tốc độ: Thay đổi liên tục từ 1.5 giây tăng dần đến 1.2 giây rồi đạt đỉnh 1.0 giây/đĩa.
+* Gameplay (4 Waves Thử Thách):
+   * Wave 1  Speed: Băng chuyền tăng tốc dồn dập. Kỹ năng yêu cầu: Sử dụng Booster Freeze để giảm áp lực.
+   * Wave 2  C3: Một loạt đĩa lỗi C3 tinh vi xuất hiện. Kỹ năng yêu cầu: Sử dụng Magnifier để soi lỗi chính xác.
+   * Wave 3  Hazard: Bom, rác, và đĩa hỏng xuất hiện cùng lúc. Kỹ năng yêu cầu: Sử dụng Otter Chef để dọn sạch chướng ngại vật nhanh chóng.
+   * Wave 4 Order Rush: 3 món Order xuất hiện liên tiếp trong thời gian ngắn. Kỹ năng yêu cầu: Kết hợp luân phiên các Booster phù hợp để hoàn thành đơn hàng.
+* Quest 3 Sao:
+   * ★: Hoàn thành 10 Order.
+   * ★★: Sử dụng thành công ít nhất 3 Booster khác nhau trong màn chơi.
+   * ★★★: Không để Bom nổ kết hợp hoàn thành toàn bộ 4 Wave thử thách.
+LEVEL 29  THỬ THÁCH TỐI THƯỢNG (MASTER CHALLENGE)
+* Target: Hoàn thành 12 Order (hoặc 10.500 Vàng).
+* Cơ chế: Màn chơi tiền đề khó nhất trước thềm Final Boss, đòi hỏi sự tập trung tối đa và kỹ năng xử lý tình huống đỉnh cao.
+* Cấu trúc 3 băng chuyền:
+   * Lane 1: xuôi
+   * Lane 2: ngược
+   * Lane 3: xuôi
+* Lane Reversal (Đảo chiều liên tục): Cứ mỗi 8 giây, đúng một lane ngẫu nhiên sẽ đổi hướng (xuôi - ngược), tạo ra sự biến đổi liên tục cấu trúc không gian luân chuyển của đĩa ăn.
+* Tốc độ biến thiên:
+   * Mức bình thường (Normal): 1.3 giây/đĩa.
+   * Đợt bứt phá (Burst): 1.0 giây/đĩa trong vòng 3 giây.
+   * Khoảng hồi sức (Recovery): Giãn cách 1.5 giây/đĩa ngay sau Burst để người chơi có khoảng thở ngắn.
+* Visual Fault & Hazard: Chủ yếu xuất hiện các lỗi C3 siêu tinh vi, kết hợp dày đặc với Bom hẹn giờ, rác bẩn và đĩa hỏng.
+* Order Board: Yêu cầu 3 món ngẫu nhiên với toàn bộ các cấp độ từ 1 sao, 2 sao đến 3 sao Quest 3 Sao:
+   * ★: Hoàn thành 12 Order.
+   * ★★: Hoàn thành ít nhất 3 Order có chứa các món đạt chuẩn 3 sao 
+   * ★★★: Accuracy  97% kết hợp không để bất kỳ quả Bom nào phát nổ.
+LEVEL 30 — FINAL BOSS: VULPES (SAVE THE SUSHI!)
+* Bối cảnh đối đầu: Cáo đỏ Vulpes – cựu Đại sư Bếp trưởng nay đã sa ngã vào con đường hắc ám – xuất hiện ngay chính giữa sảnh đấu với nụ cười ngạo mạn. Hắn thách thức người chơi bằng toàn bộ những ngóc ngách hiểm độc nhất của nghệ thuật làm sushi công nghiệp: "Ngươi nghĩ mình đã tốt nghiệp ư? Hãy chứng minh đi, nhóc con! Ta sẽ băm nát thực đơn của ngươi trong đống hỗn độn tuyệt đối này!" Người chơi buộc phải dồn toàn bộ kỹ năng tích lũy qua 29 cấp độ để đánh bại Vulpes và cứu lấy nhà hàng.
+* Target: Hoàn thành 12 Order (hoặc 12.000 Vàng).
+* Cơ chế cốt lõi: Không giới thiệu cơ chế mới, Final Boss là bản giao hưởng tổng hợp đỉnh cao của toàn bộ kiến thức, phản xạ và tư duy chiến thuật đã học xuyên suốt hành trình.
+* Cấu trúc 3 băng chuyền:
+   * Lane 1: xuôi
+   * Lane 2: ngược
+   * Lane 3: xuôi
+DIỄN BIẾN 3 PHA CHIẾN ĐẤU (3 PHASES)
+Phase 1 — Tốc Độ Cực Điểm (Speed)
+* Cấu trúc: Hệ thống 3 lane hoạt động với nhịp độ tăng tiến từ 1.3 giây rút ngắn xuống 1.0 giây/đĩa.
+* Thử thách: Vulpes liên tục kích hoạt các đợt Speed Burst dồn dập.
+* Chiến thuật: Người chơi phải tận dụng tối đa Booster Freeze (công cụ cứu nguy chiến lược tạo ra 5 giây chững lại để tái thiết lập đội hình) nhằm giảm áp lực trước khi băng chuyền phóng nhanh trở lại.
+Phase 2  Đảo Chiều Hỗn Loạn (Reversal)
+* Cấu trúc: Đúng mỗi 7 giây, một lane ngẫu nhiên sẽ đổi hướng luân phiên (xuôi -ngược).
+* Thử thách: Hệ thống luôn phát tín hiệu cảnh báo trước mỗi lần đảo chiều (không gây bất ngờ ngẫu nhiên). Luồng di chuyển liên tục bị bẻ gãy đòi hỏi khả năng bẻ lái góc nhìn cực nhanh.
+* Order Board: Yêu cầu 3 món cao cấp từ 2 đến 3 sao
+* Phase 3  Hỗn Mang Cuối Cùng (Final Chaos)
+* Cấu trúc tổng hợp: Toàn bộ cơ chế phức tạp nhất hội tụ: 3 băng chuyền ngược chiều → Đảo chiều liên tục từng lane → Speed Burst → Mạng lưới Crossover giao nhau.
+* Tốc độ: Chuẩn cơ bản 1.3 giây, bứt phá Burst đạt đỉnh 1.0 giây/đĩa.
+* Visual Fault & Hazard: Sự pha trộn toàn diện của C1 + C2 + C3 kết hợp cùng Bom hẹn giờ, rác bẩn và đĩa hỏng xuất hiện dày đặc.
+* Order cuối (Final Order):
+   * 🍣 Salmon Nigiri — 1 sao
+   * 🍣 Tuna Maki — 2 sao
+   * 🍣 Golden Sushi — 3 sao
+* Gameplay trọng tâm: Người chơi phải thực hiện đồng thời đa nhiệm đỉnh cao: Vừa vứt rác/gỡ Hazard →vừa gắp đúng món Order → vừa soi và xử lý lỗi C3→ vừa điều phối nhịp độ bằng Booster.
+🏆 FINAL QUEST
+* ★: Hoàn thành 12 Order.
+* ★★: Hoàn thành ít nhất 3 Order chứa món đạt chuẩn 3 sao 
+* ★★★: Đạt Accuracy > 97% + Không để bất kỳ quả Bom nào phát nổ + Hoàn thành thành công món Golden Sushi tối thượng.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.4 Thiết kế Boss
+
+
+
+
+CHƯƠNG 7. HỆ THỐNG CÔNG CỤ BỔ TRỢ (POWER-UPS & BOOSTER SYSTEM)
+7.1 Kính Lúp Rái Cá (Auto Inspect)
+
+
+Ý tưởng chính (Concept Idea):
+Kính Lúp Rái Cá là vật phẩm "cứu nguy thị giác" giúp người chơi nhìn xuyên qua mọi chiêu trò bẫy đồ ăn trong game.
+* Bản chất: Thay vì bắt người chơi căng mắt soi từng vi chi tiết (như hạt mè vs hạt tiêu, tương cà vs tương ớt), item này hoạt động như một cỗ máy quét (Scan/Inspect) tự động.
+* Trải nghiệm người chơi: Khi bấm kích hoạt, toàn bộ đĩa sushi hỏng, đĩa bẫy và bom lập tức bị "vạch mặt chỉ tên" bằng hiệu ứng phát sáng khoanh đỏ nổi bật trong 5 giây.
+* Giá trị thiết kế:
+   * Giải tỏa áp lực (Pacing Release): Cho người chơi 5 giây nghỉ mắt và "xả skill" vuốt ném rác liên tục ở các màn tốc độ siêu nhanh hoặc có sập điện/khói mù.
+   * Cứu chuỗi Combo & Điểm Accuracy: Giúp người chơi giữ chuỗi điểm cao mà không sợ vuốt nhầm đĩa tốt vào thùng rác.
+
+
+7.2 Băng Chuyền Đảo Chiều (Time Rewind)
+
+
+Ý tưởng chính (Concept Idea):
+Băng Chuyền Đảo Chiều là vật phẩm "cứu nguy thời gian và không gian", đóng vai trò là cơ chế tua ngược (Time Rewind) để người chơi sửa sai hoặc kéo lại cơ hội đã trôi qua.
+* Bản chất: Thay vì tác động lên đĩa đồ ăn như Kính Lúp, item này can thiệp trực tiếp vào quy luật di chuyển của băng chuyền, cho phép đảo ngược hướng trôi trong một khoảng thời gian ngắn (3 giây).
+* Trải nghiệm người chơi: Khi bấm kích hoạt, toàn bộ băng chuyền lập tức chạy lùi, kéo các đĩa sushi quý giá (như Golden Sushi), đĩa đúng Order hoặc đĩa bị lỡ tay bỏ qua quay trở lại tầm mắt.
+* Giá trị thiết kế:
+   * Sửa sai tức thì (Clutch Moment): Cứu người chơi khỏi những tình huống lỡ tay để đĩa Order trôi mất ở cuối băng, tránh bị khách đập bàn trừ điểm hay bỏ đi.
+   * Phá vỡ thế bế tắc: Phù hợp dùng trong các tình huống cúp điện, khói mù hoặc khi băng chuyền bị trôi quá nhanh làm người chơi chưa kịp thao tác.
+
+
+7.3 Rái Cá Phụ Bếp (Kitchen Helper)
+Ý tưởng chính (Concept Idea):
+Rái Cá Phụ Bếp là vật phẩm "cứu nguy tuyệt đối" (Panic Button), đóng vai trò là kỹ năng dọn dẹp diện rộng (Screen Clear) khi tình huống trên băng chuyền vượt quá tầm kiểm soát của người chơi.
+* Bản chất: Đây là trợ thủ đắc lực nhảy ra can thiệp trực tiếp vào toàn bộ không gian chơi, tự động giải quyết $100\%$ đĩa hỏng, đĩa bẫy và bom đếm giờ đang tồn tại trên màn hình cùng một lúc.
+* Trải nghiệm người chơi: Khi bấm kích hoạt, chú Rái Cá Phụ Bếp sẽ lập tức xuất hiện, thực hiện một thao tác quét sạch toàn bộ "rác" trên băng chuyền trong chớp mắt, đưa bàn chơi trở về trạng thái sạch sẽ và an toàn.
+* Giá trị thiết kế:
+   * Nút bấm giải tỏa áp lực cực hạn: Giúp người chơi thoát thua trong những tình huống "vỡ trận" (như sập điện kết hợp khói mù che tầm nhìn, hoặc tràn ngập bom sắp nổ).
+   * Reset nhịp chơi (Pacing Reset): Cho phép người chơi lấy lại sự bình tĩnh, tập trung hoàn toàn vào việc trả đúng Order cho khách mà không bị phân tâm bởi vô số đĩa bẫy dồn dập.
+
+
+7.4 Cân bằng và giá bán Booster trong Shop
+
+
+1. NGUYÊN TẮC CÂN BẰNG (BALANCING PRINCIPLES)
+Để tránh tình trạng "Pay-to-Win" làm mất tính thử thách của các màn chơi, hệ thống Booster được thiết kế theo các nguyên tắc:
+* Phân cấp công dụng (Tier System):
+   * Tier 1 – Hỗ trợ kỹ năng (Kính Lúp Rái Cá): Giá rẻ nhất, chỉ giúp tăng nhận diện thị giác chứ không tự làm hộ người chơi.
+   * Tier 2 – Tác động dòng thời gian (Băng Chuyền Đảo Chiều): Giá trung bình, sửa sai tức thì cho 1-2 đĩa trôi mất.
+   * Tier 3 – Cứu nguy toàn diện (Rái Cá Phụ Bếp): Giá cao nhất, giải quyết $100\%$ rác/bom trên màn hình khi vỡ trận.
+* Giới hạn sử dụng trong trận (In-Game Cooldown / Limit): Tối đa mang 1-2 Booster/màn hoặc cài đặt Cooldown dài giữa các lần bấm để tránh spam liên tục.
+* Nguồn cung hợp lý: Cho phép mua bằng tiền game (Đồng Cua) để người chơi cày chay vẫn tiếp cận được, nhưng giá nâng dần nếu mua quá nhiều trong ngày.
+2. PHÂN CẤP & ĐỊNH GIÁ BÁN (SHOP PRICING & TIERS)
+Vật phẩm (Booster)
+	Loại & Tác dụng chính
+	Định giá đề xuất (Đồng Cua)
+	Vai trò trong Vòng lặp Kinh tế
+	🔍 Kính Lúp Rái Cá
+	Tier 1 (Soft Support)
+
+
+Khoanh đỏ đĩa hỏng/bom trong 5s.
+	100 – 150 Cua / cái
+	Vật phẩm tiêu hao thường xuyên, phù hợp mua nhiều để đua Top/Quest 3 Sao.
+	🔄 Băng Chuyền Đảo Chiều
+	Tier 2 (Medium Clutch)
+
+
+Chạy lùi 3s để kéo đĩa quay lại.
+	250 – 300 Cua / cái
+	Mua khi gặp các màn tốc độ cao hoặc Order khó để bảo toàn chuỗi Combo.
+	🧹 Rái Cá Phụ Bếp
+	Tier 3 (Hard Reset / Panic)
+
+
+Dọn sạch 100\% rác và bom lập tức.
+	500 – 600 Cua / cái
+	"Bảo hiểm" đắt giá cho các màn Boss hoặc Endless Mode khi nguy cơ thua cao.
+	3. ĐÓNG GÓI BÁN HÀNG (PACKAGING & SINK MECHANICS)
+* Gói Combo Tiết Kiệm (Bundles):
+   * Gói Tân Thủ (Starter Pack): 3 Kính Lúp + 2 Đảo Chiều (Giảm $20\%$).
+   * Gói Cứu Nguy (Survival Bundle): 2 Đảo Chiều + 2 Phụ Bếp (Dành cho người chơi kẹt ở màn Boss/Level khó).
+* Cơ chế "Giá leo thang" (Dynamic Pricing):
+   * Mua 3 lượt đầu tiên trong ngày bằng Đồng Cua sẽ có giá chuẩn. Từ lượt thứ 4 trở đi, giá tăng nhẹ $+10\%$ để khuyến khích người chơi rèn luyện kỹ năng thay vì quá lạm dụng mua vật phẩm.

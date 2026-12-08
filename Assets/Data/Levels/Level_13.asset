@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0aa99b60a4aa71245846e3497397f16d, type: 3}
+  m_Name: Level_13
+  m_EditorClassIdentifier: Assembly-CSharp::Ottershi.Data.LevelConfigSO
+  levelNumber: 13
+  levelTitle: "Booster \u0110\xF3ng B\u0103ng"
+  tutorialHint: "B\u1EA5m \u0110\xF3ng B\u0103ng \u0111\u1EC3 d\u1EEBng to\xE0n b\u1ED9
+    b\u0103ng chuy\u1EC1n 5s v\xE0 b\xECnh t\u0129nh ph\xE2n lo\u1EA1i l\u1ED7i C2."
+  laneCount: 2
+  lane0Forward: 1
+  lane1Forward: 1
+  lane2Forward: 1
+  baseSecondsPerPlate: 1.9
+  primaryPattern: 2
+  hasStutter: 0
+  hasZigzag: 1
+  hasLaneShift: 0
+  hasCrossover: 0
+  hasFog: 0
+  hasVariableSpeed: 0
+  speedCycleSeconds: []
+  speedCycleStepDuration: 8
+  autoReverseIntervalSeconds: 0
+  targetOrders: 8
+  targetGold: 3500
+  requiredAccuracyPercent: 94
+  defectRatio: 0.42
+  c2Weight: 0.55
+  c3Weight: 0
+  hazardWeight: 0
+  bombWeight: 0
+  boss: 0
+  isDoubleOrder: 1
+  isRandomOrder: 1
+  allowTwoStar: 1
+  allowThreeStar: 0
+  isFinalLevel30: 0
+  star1QuestDescription: Complete 8 Orders
+  star2QuestDescription: Use Freeze Booster successfully
+  star3QuestDescription: "Complete a 2-dish 2\u2605 Order during Freeze"
